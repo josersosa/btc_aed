@@ -13,3 +13,4 @@ www/btc_aed_report_*.html
 # OS
 .DS_Store
 Thumbs.db
+.positai

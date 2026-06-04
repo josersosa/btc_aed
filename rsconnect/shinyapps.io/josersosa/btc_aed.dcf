@@ -1,0 +1,13 @@
+name: btc_aed
+title: btc_aed
+username: josersosa
+account: josersosa
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 17465556
+bundleId: 12081400
+url: https://josersosa.shinyapps.io/btc_aed/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
+ignoredFiles: AGENTS.md|report.Rmd|www/btc_aed_report_20260603_220146.html|www/btc_aed_report_20260603_232537.html

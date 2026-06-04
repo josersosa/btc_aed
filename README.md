@@ -56,18 +56,18 @@ O desde RStudio abriendo `btc_aed.Rproj` y ejecutando el app.
 
 ## ¿Como ejecutar la aplicación?
 
-Este programa esta disponible en línea a traves de josersosa.shinyapps.io/TestHipotesis. También se puede ejecutar localmente en Rstudio. A continuación una ejemplo de como ejecutarlo desde el repositorio de github.com:
+Este programa esta disponible en línea a traves de https://josersosa.shinyapps.io/btc_aed/. También se puede ejecutar localmente en Rstudio. A continuación una ejemplo de como ejecutarlo desde el repositorio de github.com:
 
 ```r
 library(shiny)
-shiny::runGitHub('TestHipotesis', 'josersosa')
+shiny::runGitHub('btc_aed', 'josersosa')
 ```
 
 Pero si desea descargarla y correrla localmente puede usar:
 
 ```r
 library(shiny)
-runApp('/ruta al directorio/TestHipotesis')
+runApp('/ruta al directorio/btc_aed')
 ```
 
 ## Requisitos
@@ -81,3 +81,4 @@ install.packages("shiny",dependencies=TRUE)
 ## Sesión de Opencode
 opencode -s ses_170fdc755ffesfhx52egHAdtRi
 opencode -s ses_17123d696ffe2ysIA7QlF4fcAO
+
