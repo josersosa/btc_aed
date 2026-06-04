@@ -1,0 +1,15 @@
+# Generated data
+btc_aed_data.rds
+
+# Reports
+www/btc_aed_report_*.html
+
+# RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# OS
+.DS_Store
+Thumbs.db
